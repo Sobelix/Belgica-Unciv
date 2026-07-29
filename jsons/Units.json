@@ -1,0 +1,10 @@
+[
+  {
+    "id": "example_unit",
+    "name": "Example Unit",
+    "type": "Melee",
+    "attack": 5,
+    "defense": 3,
+    "movement": 2
+  }
+]

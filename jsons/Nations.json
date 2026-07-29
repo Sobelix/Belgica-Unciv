@@ -1,0 +1,9 @@
+[
+  {
+    "id": "belgica",
+    "name": "Belgica",
+    "description": "A sample nation",
+    "leader": "Duke Example",
+    "colors": ["#FF0000","#00FF00"]
+  }
+]

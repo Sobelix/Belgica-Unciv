@@ -1,0 +1,12 @@
+name: Autoupdate
+
+on:
+  schedule:
+    - cron: '0 0 * * 0'
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for updates
+        run: echo "No updates"
