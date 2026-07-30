@@ -2,8 +2,34 @@
   {
     "id": "belgica",
     "name": "Belgica",
-    "description": "A sample nation",
-    "leader": "Duke Example",
-    "colors": ["#FF0000","#00FF00"]
+    "leaderName": "John Beton",
+    "adjective": ["Belgisch"],
+    "description": "Een trotse natie die wetenschap en vooruitgang nastreeft.",
+    "startBias": ["Plains","Grassland"],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "Wij, Belgica, treden aan onder leiding van John Beton.",
+    "startIntroPart2": "Onze steden streven naar kennis, handel en culturele bloei.",
+    "declaringWar": "Belgica zal haar waarden verdedigen!",
+    "attacked": "Aanval op Belgica is een aanval op ons volk!",
+    "defeated": "Belgica is gevallen, maar onze geest leeft voort.",
+    "introduction": "Welkom in Belgica — een natie van wetenschap, chocolade en bieren.",
+    "neutralHello": "Gegroet.",
+    "hateHello": "Wat wil je?",
+    "outerColor": [0,0,0],
+    "innerColor": [255,223,0],
+    "colors": ["#000000","#FFD700","#FF0000"],
+    "cities": [
+      "Gent",
+      "Brussel",
+      "Antwerpen",
+      "Brugge",
+      "Luik",
+      "Leuven",
+      "Charleroi",
+      "Mons",
+      "Namur",
+      "Mechelen",
+      "Hasselt"
+    ]
   }
 ]
